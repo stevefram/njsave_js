@@ -1,0 +1,14 @@
+{
+  "name": "njsave-salesforce",
+  "version": "1.0.0",
+  "description": "Salesforce integration using OAuth 2.0 JWT Bearer authentication",
+  "type": "module",
+  "scripts": {
+    "auth": "node src/auth.js",
+    "test-connection": "node src/test-connection.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
